@@ -1,0 +1,20 @@
+{
+  "name": "study-cards-cli",
+  "version": "1.0.0",
+  "description": "Minimal CLI flashcard study app",
+  "type": "module",
+  "main": "dist/cli/cli.js",
+  "bin": {
+    "study-cards": "dist/cli/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.21",
+    "typescript": "~5.8.0",
+    "vitest": "^1.6.0"
+  }
+}

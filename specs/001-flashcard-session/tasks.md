@@ -34,9 +34,9 @@ implementation and testing of each story.
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 Initialize Node.js project with package.json and TypeScript
+- [X] T001 Initialize Node.js project with package.json and TypeScript
       configuration (tsconfig.json with strict mode)
-- [ ] T002 [P] Configure Vitest in vitest.config.ts with TypeScript support
+- [X] T002 [P] Configure Vitest in vitest.config.ts with TypeScript support
 - [ ] T003 [P] Configure ESLint and Prettier for code quality
 
 ---
@@ -45,9 +45,9 @@ implementation and testing of each story.
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T004 [P] Create directory structure: src/parser, src/evaluator,
+- [X] T004 [P] Create directory structure: src/parser, src/evaluator,
       src/session, src/cli, tests/unit, tests/integration
-- [ ] T005 Create shared types (Flashcard, SessionState, SessionResult)
+- [X] T005 Create shared types (Flashcard, SessionState, SessionResult)
       in src/types.ts per data-model.md
 
 **Checkpoint**: Foundation ready — user story implementation can now begin
@@ -67,18 +67,18 @@ Run with an empty file and verify "No questions found" + exit code 2.
 
 > **Write these tests FIRST, ensure they FAIL before implementation**
 
-- [ ] T006 [P] [US1] Write unit test for Markdown parser (valid file with 3
+- [X] T006 [P] [US1] Write unit test for Markdown parser (valid file with 3
       flashcards) in tests/unit/parser.test.ts
-- [ ] T007 [P] [US1] Write unit test for Markdown parser (file not found,
+- [X] T007 [P] [US1] Write unit test for Markdown parser (file not found,
       empty file, malformed entries) in tests/unit/parser.test.ts
-- [ ] T008 [P] [US1] Write unit test for CLI argument parsing and file
+- [X] T008 [P] [US1] Write unit test for CLI argument parsing and file
       validation in tests/unit/cli.test.ts
 
 ### Implementation for User Story 1
 
-- [ ] T009 [US1] Implement Markdown parser (read file, parse `##` headings,
+- [X] T009 [US1] Implement Markdown parser (read file, parse `##` headings,
       extract question-answer pairs) in src/parser/markdown.ts
-- [ ] T010 [US1] Implement CLI entry point (argument parsing, file
+- [X] T010 [US1] Implement CLI entry point (argument parsing, file
       validation, first-question display) in src/cli/cli.ts
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and
